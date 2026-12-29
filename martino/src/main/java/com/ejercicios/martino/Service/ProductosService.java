@@ -16,7 +16,14 @@ public class ProductosService {
             return repositorio.findByNombre(nombre);
         }
         throw new RuntimeException("No existe el producto con el nombre: "+nombre);
-
+    }
+    public Productos[] todosProductos(){
+        return repositorio.findAll().toArray(new Productos[]{});
+    }
+    public void descontarStock(String nombre,int desc){
+        Productos p = encontrarPorNombre(nombre);
+        p.setStock(desc);
+        repositorio.save(p);
     }
 public void eliminarCarrito(){}
 }

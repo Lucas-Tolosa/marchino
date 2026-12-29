@@ -31,3 +31,20 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Variables de entorno y credenciales de conexión (lo más importante)
+.env
+.env.local
+.env.*.local
+.pgpass
+
+# Volúmenes y carpetas de datos locales (ej. si usás Docker)
+pgdata/
+postgres-data/
+data/
+
+# Backups, volcados (dumps) y registros (logs)
+*.sql
+*.dump
+*.backup
+*.log

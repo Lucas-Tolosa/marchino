@@ -3,7 +3,6 @@ package com.ejercicios.martino.domain;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 
-@Entity
 public class itemCarrito {
     @Id
     private int id;
